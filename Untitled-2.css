@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(to bottom, #70c5ce, #ffffff);
+  overflow: hidden;
+  font-family: sans-serif;
+}
+canvas {
+  display: block;
+  margin: 0 auto;
+  background: #70c5ce;
+  border: 2px solid #000;
+}
+h1 {
+  text-align: center;
+  padding: 10px;
+  font-size: 24px;
+  color: #333;
+}
